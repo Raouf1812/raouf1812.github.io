@@ -6,5 +6,13 @@
       "package_name": "io.github.raouf1812.twa",
       "sha256_cert_fingerprints": ["C1:B8:39:FE:E9:32:D5:99:5B:92:06:5F:CB:19:48:DF:84:27:AE:F3:AB:86:48:80:BC:67:A4:A7:6E:C4:85:15"]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.orton.twa",
+      "sha256_cert_fingerprints": ["9D:83:F6:7C:9C:84:55:E1:E8:14:62:A4:F9:3A:DD:18:8F:56:2C:CE:68:2D:97:C0:51:EA:0E:F7:32:C4:FE:FA"]
+    }
   }
 ]
